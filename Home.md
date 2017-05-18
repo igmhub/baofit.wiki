@@ -1,15 +1,16 @@
 # BAOFIT
 
 Code is hosted at [github](https://github.com/igmhub/baofit).
- * [[Quickstart|Quickstart]]
- * [[Installation|Install]]
+ * [[Quickstart|Quickstart]] (TODO: fix formatting)
+ * [[Installation|Install]] (TODO: fix formatting)
  * [[Input Data Format|Format]]
  * [[Output Files|Outputs]]
  * [[Model Options|Model-Options]]
- * [[Demonstration and Validation|Validation]]
+ * [[Demonstration and Validation|Validation]] (TODO: fix formatting, upload multiFit.png)
 
 # History
 
+(TODO: fix formatting)
 
 Click on a date for details:
  * [[https://github.com/deepzot/baofit/commit/887d76afc83d7436a71b53b0db221ff50c432098 |24-Mar-17]]:
