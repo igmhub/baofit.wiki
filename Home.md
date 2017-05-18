@@ -1,12 +1,12 @@
 # BAOFIT
 
 Code is hosted at [github](https://github.com/igmhub/baofit).
- * Quickstart
- * Installation
+ * [[Quickstart|Quickstart]]
+ * [[Installation|Install]]
  * [[Input Data Format|Format]]
  * [[Output Files|Outputs]]
  * [[Model Options|Model-Options]]
- * Demonstration and Validation
+ * [[Demonstration and Validation|Validation]]
 
 # History
 
