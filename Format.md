@@ -25,7 +25,7 @@ The grid used to sample the correlation function consists of 3 axes:
 
 The following combinations are currently supported via the `data-format` command-line/config option, but other conventions are easy to add:
 
-
+<a name="format-table"></a>
 | data-format        | Axis 1 | Axis 2 | Axis 3 | Notes |
 |--------------------|--------|--------|--------|-------|
 | comoving-cartesian | r(par) in Mpc/h | r(perp) in Mpc/h | redshift | use --axis(1,2,3)-bins options |
