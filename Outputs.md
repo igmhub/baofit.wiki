@@ -1,4 +1,4 @@
-# BAOFIT Output Files 3
+# BAOFIT Output Files
 
 All output files use a common prefix that is set using the `--output-prefix` command-line option. This is denoted <PREFIX> in the examples below.
 
