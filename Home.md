@@ -2,7 +2,7 @@
 
 Code is hosted at [github](https://github.com/igmhub/baofit).
  * [[Quickstart|Quickstart]]
- * [[Installation|Install]] (TODO: fix formatting)
+ * [[Installation|Install]]
  * [[Input Data Format|Format]]
  * [[Output Files|Outputs]]
  * [[Model Options|Model-Options]]
