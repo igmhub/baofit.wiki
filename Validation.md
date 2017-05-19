@@ -14,7 +14,7 @@ axis3-bins = {2.25}
 
 ## Theory
 
-Use the linear LCDM template calculated at z = 2.25 with !OmegaLambda = 0.73, !OmegaBaryon*h^2 = 0.0227, h = 0.7 (whose multipoles from 40-200 Mpc/h are tabulated in `models/DR9LyaMocks.<ell>.dat` with `<ell>=0,2,4`). The corresponding theory configuration is:
+Use the linear LCDM template calculated at z = 2.25 with OmegaLambda = 0.73, OmegaBaryon*h^2 = 0.0227, h = 0.7 (whose multipoles from 40-200 Mpc/h are tabulated in `models/DR9LyaMocks.<ell>.dat` with `<ell>=0,2,4`). The corresponding theory configuration is:
 
 ```
 modelroot = ../models/
