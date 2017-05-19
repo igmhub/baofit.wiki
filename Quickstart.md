@@ -1,87 +1,98 @@
-= BAOFIT Quick Start Guide =
+# BAOFIT Quick Start Guide
 
-== Pre-requisites ==
+## Pre-requisites
 
 The following standard packages are required:
- * [[http://www.boost.org/|boost]] (version >= 1.49)
- * [[http://www.netlib.org/lapack/|lapack]] and [[http://www.netlib.org/blas/|blas]]
- * [[http://www.gnu.org/software/gsl/|GNU Scientific Library]]
- * [[http://www.fftw.org|fftw3]]
- * [[http://lcgapp.cern.ch/project/cls/work-packages/mathlibs/minuit/index.html|Minuit2]]
+ * [boost](http://www.boost.org/) (version >= 1.49)
+ * [lapack](http://www.netlib.org/lapack/) and [blas](http://www.netlib.org/blas/)
+ * [GNU Scientific Library](http://www.gnu.org/software/gsl/)
+ * [fftw3](http://www.fftw.org)
+ * [Minuit2](http://lcgapp.cern.ch/project/cls/work-packages/mathlibs/minuit/index.html)
 
 If you think these are probably already installed, just go ahead with the next steps which will check for the necessary libraries in standard places.
 
-== Download DeepZot Packages ==
+## Download DeepZot Packages
 
-Checkout the code using [[http://git-scm.com/|git]] (recommended for keeping up to date and contributing, but requires that you have installed git):
+Checkout the code using [git](http://git-scm.com/) (recommended for keeping up to date and contributing, but requires that you have installed git):
 
-{{{
+```
 git clone git://github.com/deepzot/likely.git
 git clone git://github.com/deepzot/cosmo.git
 git clone git://github.com/deepzot/baofit.git
-}}}
+```
 
-Otherwise, download and unpack a [[https://github.com/deepzot/likely/archive/master.zip|zipfile]], for example:
-{{{
+Otherwise, download and unpack a [zipfile](https://github.com/igmhub/likely/archive/master.zip), for example:
+
+```
 curl -k -L -O https://github.com/deepzot/baofit/archive/master.zip
 tar -xf master.zip
-}}}
+```
+
 Note: the extracted directory name will be different in this case (something like "baofit-master").
 
-== Build and Install ==
+## Build and Install
 
 The following commands will build and install the DeepZot packages. The "configure" script will identify any missing dependencies for each of the packages. The packages must be built in order listed below.
 
-=== likely ===
-See [[DeepZot/Likely/Install|here]] for more details.
-{{{
+### likely
+See [here](https://github.com/igmhub/likely) for more details.
+
+```
 cd likely/build
 ../configure
 make
 sudo make install
 cd ../..
-}}}
-=== cosmo ===
-See [[DeepZot/Cosmo/Install|here]] for more details.
-{{{
+```
+
+### cosmo
+See [here](https://github.com/igmhub/cosmo) for more details.
+
+```
 cd cosmo/build
 ../configure
 make
 sudo make install
 cd ../..
-}}}
-=== baofit ===
-See [[DeepZot/Baofit/Install|here]] for more details.
-{{{
+```
+
+### baofit
+See [[here|Install]] for more details.
+
+```
 cd baofit/build
 ../configure
 make
 sudo make install
 cd ../..
-}}}
+```
 
-== Run ==
+## Run
 
 Use `baofit ...` to access the executable installed by the `sudo make install` step above. If you are making changes to the code, you can also test the most recently built version using `./baofit` from the `baofit/build/` directory, and then only do the install step once the changes have been tested and committed. The examples below assume that you are using the installed version.
 
 To get the complete list of command line options, type:
-{{{
+
+```
 baofit --help
-}}}
+```
 
 A number of analysis configurations are already specified via ".ini" files located in baofit/config directory. 
 
-=== Example: BOSS DR9 Lyman-alpha forest analysis (Slosar et al., 2013) ===
+### Example: BOSS DR9 Lyman-alpha forest analysis (Slosar et al., 2013)
 
 The file `baofit/data/README.txt` explains how to reproduce the published BOSS results. Run the installed `baofit` from a subdirectory of the baofit package specifying the config file to use.
-{{{
+
+```
 baofit -i ../config/BOSSDR9LyaF.ini
-}}}
+```
+
 The default configuration assumes that the data files (`BOSSDR9LyaF.data` and `BOSSDR9LyaF.cov`) are in `../data/` and that the model templates
 are in `../models/`, but you can set these using the `--data` and `--modelroot` options if needed.
 
 The following fit results should be printed to the console:
-{{{
+
+```
 Model initialized.
 Fit Model "BAO Correlation Model" has initial parameters:
                        beta =     1.400000 +/-     0.100000 $    1.40 \pm 0.10 $ gauss prior @ (1,1.8;1)
@@ -160,14 +171,18 @@ dist add z0 mu2 r-1 rP0 rT0 :    -0.021038     0.234140    -0.065595    -0.02140
 dist add z0 mu4 r-2 rP0 rT0 :    -0.046073    -0.079509     0.083839    -0.149225     0.064701    -0.521666     0.590835    -0.340325    -0.158256    -0.059752     0.450290     0.000066
 dist add z0 mu4 r-1 rP0 rT0 :    -0.044939     0.176808    -0.112033     0.164540    -0.081567     0.583541    -0.661810     0.386794     0.122616     0.063238    -0.501415    -0.974738     0.000169
  dist add z0 mu4 r0 rP0 rT0 :     0.038121    -0.165819     0.140504    -0.153298     0.067197    -0.609858     0.710376    -0.424761    -0.160288    -0.030299     0.528037     0.918563    -0.976130     0.000103
-}}}
+```
 
 This configuration also outputs the following files to the working directory:
-{{{
+
+```
 BOSSDR9LyaF_fit.config  BOSSDR9LyaF_residuals.dat  BOSSDR9LyaF_save.pars  BOSSDR9LyaF_save.pcov
-}}}
-If you use mathematica, there are some functions [[https://github.com/deepzot/mathpkg|defined here]] to help with reading these outputs and producing nice plots. To produce a 2D chisq scan in the BAO parameters, use:
-{{{
+```
+
+If you use mathematica, there are some functions [defined here](https://github.com/deepzot/mathpkg) to help with reading these outputs and producing nice plots. To produce a 2D chisq scan in the BAO parameters, use:
+
+```
 baofit -i ../config/BOSSDR9LyaF.ini --ndump 0 --parameter-scan
-}}}
+```
+
 Look for the `binning` keyword in the fit config file to modify the scan parameters.
