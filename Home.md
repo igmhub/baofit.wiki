@@ -1,7 +1,7 @@
 # BAOFIT
 
 Code is hosted at [github](https://github.com/igmhub/baofit).
- * [[Quickstart|Quickstart]] (TODO: fix formatting)
+ * [[Quickstart|Quickstart]]
  * [[Installation|Install]] (TODO: fix formatting)
  * [[Input Data Format|Format]]
  * [[Output Files|Outputs]]
