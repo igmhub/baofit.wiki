@@ -127,7 +127,7 @@ Click on a date for details:
    * Standardize on LyaF (instead of LyAF) in filenames
    * Add cov-sample-size command line option to automatically rescale chisq icov by (N-n-2)/(N-1)
  * [14-Jun-13](https://github.com/deepzot/baofit/commit/34320efe6c1bbb97c36c12252521d19bac4083ff):
-   * Re-enable support for fitting multipole datasets ([[/Multipole|more details here]])
+   * Re-enable support for fitting multipole datasets ([[more details here|Multipole]])
    * Multipole fits now write results in a format suitable for input to a multipole fit
    * General cleanup of obsolete parts of the code and the BOSS DR9 Lya legacy fit
    * Update demo/ with a companion [[wiki page|Validation]]
