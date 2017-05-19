@@ -7,6 +7,7 @@ Code is hosted at [github](https://github.com/igmhub/baofit).
  * [[Output Files|Outputs]]
  * [[Model Options|Model-Options]]
  * [[Demonstration and Validation|Validation]] (TODO: upload multiFit.png)
+ * [[Multipole Fit Checks|Multipole]] (TODO: upload chisq.png)
 
 # History
 
