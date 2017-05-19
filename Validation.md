@@ -60,6 +60,7 @@ cd .../baofit/build
 ```
 
 The fit results are in excellent agreement with the predictions of an analytic Fisher matrix calculation:
+
 | Fit        | chi^2 / dof       | beta             | alpha_par        | alpha_perp       | rho(beta,alpha_par) | rho(beta,alpha_perp) | rho(alpha_par,alpha_perp) |
 |------------|-------------------|------------------|------------------|------------------|---------------------|----------------------|---------------------------|
 | 2D Fisher  |                   | +-0.0090         | +- 0.0044        | +- 0.0067        | +0.0166             | +0.0002              | -0.4855                   |
@@ -110,12 +111,14 @@ Second, fit the ell = 0,2 set:
 
 
 The fit results are again in good agreement with the predictions of an analytic Fisher matrix calculation.
+
 | Fit            | chi^2 / dof      | beta             | alpha_par        | alpha_perp       | rho(beta,alpha_par) | rho(beta,alpha_perp) | rho(alpha_par,alpha_perp) |
 |----------------|------------------|------------------|------------------|------------------|---------------------|----------------------|---------------------------|
 | 2D Fisher      |                  | +-0.0090         | +- 0.0044        | +- 0.0067        | +0.0166             | +0.0002              | -0.4855                   |
 | Multi Fisher   |                  | +-0.0101         | +- 0.0054        | +- 0.0083        | +0.0145             | -0.0138              | -0.4783                   |
 | multi_to_bao_0 | 87.6232 / (87-3) | 1.4115 +- 0.0103 | 0.9943 +- 0.0044 | 1.0018 +- 0.0080 | +0.0134             | -0.0109              | -0.4867                   |
 | multi_to_bao_1 | 45.1803 / (58-3) | 1.4141 +- 0.0097 | 0.9969 +- 0.0048 | 0.9972 +- 0.0073 | +0.0097             | -0.0016              | -0.5475                   |
+
 Comparing the first two rows, we see that going from 800 to 87 parameters increases the errors by a small but not insignificant amount. (The more significant benefit of fitting in 2D is the extra flexibility to study and account for systematics). Comparing the last two rows, we see that there is essentially no loss of information when neglecting the hexadecapole (ell = 4). The plot below shows the monopole (left) and quadrupole (right) for the `multi_to_bao_0` best fit.
 
 {{attachment:multiFit.png}}
